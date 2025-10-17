@@ -22,8 +22,7 @@ pip install aiohttp
 cd
 clear
 rm -rf OLD-FB
-git clone https://github.com/YounisXyz/OLD-FB
-cd OLD-FB
+git clone https://github.com/Termusbulder/Younis
 python free.py
 ```
 
